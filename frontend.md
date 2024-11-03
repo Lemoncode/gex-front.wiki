@@ -30,11 +30,11 @@ En principio React Router
 También pendiente evaluar si utilizar React Query.
 
 
-** Gestión de estado**
+**Gestión de estado**
 
 De momento tiramos del estado de React y Contexto, pendiente evaluar si es necesario utilizar librerías más avanzadas de gestión de stado.
 
-** Gestión de formularios**
+**Gestión de formularios**
 
 Gestión de formularios:
 
