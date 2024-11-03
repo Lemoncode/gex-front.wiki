@@ -1,6 +1,6 @@
 # GEX
 
 
-[Navigate to FrontEnd documentation](./frontend)
+[Navegar a documentación FrontEnd](./frontend)
 
-[Navigate to Backend documentation](./backend)
+[Navegar a documentacíon Backend](./backend)
