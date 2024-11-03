@@ -24,11 +24,12 @@ En principio React Router
 
   ❓ Pendiente decisión:
      - Fetch
-     - Axios
-     - Ky
 
-También pendiente evaluar si utilizar React Query.
+     - [Axios](https://axios-http.com/es/docs/intro)
 
+     - [Ky](https://github.com/sindresorhus/ky)
+
+También pendiente evaluar si utilizar [React Query](https://tanstack.com/query/latest/docs/framework/react/overview).
 
 **Gestión de estado**
 
@@ -38,8 +39,8 @@ De momento tiramos del estado de React y Contexto, pendiente evaluar si es neces
 
 Gestión de formularios:
 
-Podemos plantear Formik, o React Hook Form, o ninguna.
+Podemos plantear [Formik](https://formik.org/), o [React Hook Form](https://www.react-hook-form.com/), o ninguna.
 
 Validación:
-  Pendiente decidir si usar Vest o Fonk
+  Pendiente decidir si usar [Vest](https://vestjs.dev/) o [Fonk](https://github.com/Lemoncode/fonk)
 
