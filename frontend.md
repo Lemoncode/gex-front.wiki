@@ -23,11 +23,11 @@ En principio React Router
 **Acceso a datos**
 
   ❓ Pendiente decisión:
-     - Fetch
+     - Fetch.
 
-     - [Axios](https://axios-http.com/es/docs/intro)
+     - [Axios](https://axios-http.com/es/docs/intro).
 
-     - [Ky](https://github.com/sindresorhus/ky)
+     - [Ky](https://github.com/sindresorhus/ky).
 
 También pendiente evaluar si utilizar [React Query](https://tanstack.com/query/latest/docs/framework/react/overview).
 
