@@ -17,10 +17,12 @@ gex/
     ├── records/
     │   ├── list/
     │   ├── edit/
-    │   ├── create-acf/
-    │   ├── create-minor-contract/
-    │   ├── create-open-contract/
-    │   └── create-centralized-contract/
+    │   ├── renewals/
+    │   ├── create/     
+    │   │   ├── create-acf/
+    │   │   ├── create-minor-contract/
+    │   │   ├── create-open-contract/
+    │   │   └── create-centralized-contract/
     ├── companies/
     │   ├── list/
     │   ├── create/
