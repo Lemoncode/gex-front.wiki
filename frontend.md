@@ -6,6 +6,31 @@ Vamos a seguir este guía
 
 https://github.com/Lemoncode/lemon-front-estructura
 
+## Propuesta estructura primer nivel
+
+```
+gex/
+├── common/
+├── core/
+├── layout/
+└── modules/
+    ├── records/
+    │   ├── list/
+    │   ├── edit/
+    │   ├── create-acf/
+    │   ├── create-minor-contract/
+    │   ├── create-open-contract/
+    │   └── create-centralized-contract/
+    ├── companies/
+    │   ├── list/
+    │   ├── create/
+    │   └── edit/
+    └── users/
+        ├── list/
+        ├── create/
+        └── edit/
+```
+
 ## Tecnologías
 
 **Enrutado**
